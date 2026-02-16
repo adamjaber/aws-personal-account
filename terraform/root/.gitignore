@@ -1,0 +1,40 @@
+.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+tfplan
+
+# Sensitive variable definitions (keep example files tracked)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+!*.tfvars.json.example
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files (may contain credentials)
+.terraformrc
+terraform.rc
+
+# Local dev dirs
+.idea/
+.vscode/
+
+# macOS metadata (in case repo is shared)
+.DS_Store
+
+.envrc
+.env
